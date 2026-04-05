@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spelling Bee Trainer</title>
+  <style>
+    body { font-family: Arial; padding: 20px; max-width: 600px; margin: auto; }
+    .box { border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
+    #result { font-weight: bold; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+  <h1>Spelling Bee Practice</h1>
+
+  <div class="box">
+    <p><strong>Word Meaning:</strong> <span id="meaning"></span></p>
+    <p><strong>Part of Speech:</strong> <span id="pos"></span></p>
+
+    <button id="listenBtn">🔊 Hear Word</button>
+
+    <br><br>
+
+    <input id="answer" placeholder="Type the spelling" autocomplete="off" />
+    <button id="checkBtn">Check</button>
+
+    <p id="result"></p>
+
+    <button id="nextBtn" style="display:none;">Next Word</button>
+  </div>
+
+  <br>
+
+  <button id="endBtn">End Session</button>
+  <p id="score"></p>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
